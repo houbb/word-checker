@@ -16,6 +16,15 @@ import java.util.List;
  */
 public class EnWordCheckerHelperTest {
 
+    @Test
+    public void dayOfWeekTest() {
+        String[] days = {"Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"};
+        for (String day : days) {
+            Assert.assertTrue(day, WordCheckerHelper.isCorrect(day));
+            Assert.assertEquals(day, WordCheckerHelper.correct(day));
+        }
+    }
+
     /**
      * 是否拼写正确
      */

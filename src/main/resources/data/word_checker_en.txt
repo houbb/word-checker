@@ -92039,6 +92039,7 @@ frictionally,1
 frictionless,28
 frictionlessly,1
 frictions,23
+friday,1
 fridge,9213
 fridged,1
 fridges,258
@@ -147572,6 +147573,7 @@ mondain,18
 mondaine,1
 mondaines,1
 mondains,1
+monday,1
 monde,345
 mondegreen,1
 mondegreens,1
@@ -209774,6 +209776,7 @@ saturation,367
 saturations,4
 saturator,2
 saturators,1
+saturday,1
 saturnalia,53
 saturnalian,1
 saturnalianly,1
@@ -234982,6 +234985,7 @@ sundae,711
 sundaes,230
 sundari,85
 sundaris,1
+sunday,1
 sundeck,18
 sundecks,1
 sunder,386
@@ -244872,6 +244876,7 @@ thurify,1
 thurifying,1
 thurl,6
 thurls,1
+thursday,1
 thus,11684
 thuses,4
 thusly,133
@@ -251555,6 +251560,7 @@ tucutuco,1
 tucutucos,1
 tucutucu,1
 tucutucus,1
+tuesday,1
 tufa,24
 tufaceous,1
 tufas,1
@@ -268705,6 +268711,7 @@ wedgings,1
 wedgy,35
 wedlock,577
 wedlocks,1
+wednesday,1
 weds,200
 wee,7190
 weed,9084
